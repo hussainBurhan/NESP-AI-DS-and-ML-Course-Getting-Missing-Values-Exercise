@@ -49,6 +49,8 @@ y = phones_csv_2['Price ($)']
 from sklearn.impute import SimpleImputer
 from sklearn.compose import ColumnTransformer
 
+import utils.transport
+import utils.session
 # Defining imputation strategies for different features
 brand_feature = SimpleImputer(strategy='constant', fill_value='missing')
 ram_feature = SimpleImputer(strategy='constant', fill_value=8)
